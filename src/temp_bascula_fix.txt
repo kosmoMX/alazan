@@ -1,0 +1,4 @@
+Eliminar desde línea 3027 hasta línea 3161 (todos los campos de Peso Tara, Peso Neto, Impurezas, etc.)
+Dejar solo:
+- Peso Bruto con botones
+- Botón Guardar
